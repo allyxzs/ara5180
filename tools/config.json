@@ -1,0 +1,33 @@
+{
+ "n": 5180,
+ "name": "Rhythm Games Planner",
+ "function": "Local rhythm games planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ffd6a5",
+ "layout": "console",
+ "port": 51800,
+ "defaults": [
+  32.0,
+  8.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  15.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned rhythm tracks",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 100 V40 M50 100 V28 M70 100 V52 M90 100 V34\" stroke=\"#ffd6a5\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"72\" r=\"8\" fill=\"#ffd6a5\"/><circle cx=\"50\" cy=\"54\" r=\"8\" fill=\"#ffd6a5\"/><circle cx=\"70\" cy=\"80\" r=\"8\" fill=\"#ffd6a5\"/><circle cx=\"90\" cy=\"62\" r=\"8\" fill=\"#ffd6a5\"/><path d=\"M20 100 h80\" stroke=\"#ffd6a5\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
